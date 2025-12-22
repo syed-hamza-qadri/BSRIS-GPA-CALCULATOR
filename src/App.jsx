@@ -51,8 +51,22 @@ const GPACalculator = () => {
     { name: 'Pakistan Studies & Global Perspective', code: 'PAK 105', creditHours: '2', grade: '', required: true },
     { name: 'Technical Writing & Presentation Skills', code: 'ENG 320', creditHours: '3', grade: '', required: true },
     { name: 'Civics and Community Engagement', code: 'HSS 219', creditHours: '2', grade: '', required: true },
-    { name: 'Electronic Devices & Circuits', code: '', creditHours: '3', grade: '', required: true },
+    { name: 'Electronic Devices & Circuits', code: 'EEN 224', creditHours: '3', grade: '', required: true },
+    { name: 'Electronic Devices & Circuits Lab', code: 'EEL 224', creditHours: '1', grade: '', required: true },
     { name: 'Understanding Quran III', code: 'ISL 110', creditHours: '0', grade: '', required: false }
+  ];
+
+  const semester5Courses = [
+    { name: 'Robotic System & Programming', code: '', creditHours: '3', grade: '', required: true },
+    { name: 'Robotic System & Programming Lab', code: '', creditHours: '1', grade: '', required: true },
+    { name: 'Sensors & Actuators', code: '', creditHours: '3', grade: '', required: true },
+    { name: 'Sensors & Actuators Lab', code: '', creditHours: '1', grade: '', required: true },
+    { name: 'Linear Control System', code: '', creditHours: '3', grade: '', required: true },
+    { name: 'Linear Control System Lab', code: '', creditHours: '1', grade: '', required: true },
+    { name: 'Signal & Systems', code: '', creditHours: '3', grade: '', required: true },
+    { name: 'Signal & Systems Lab', code: '', creditHours: '1', grade: '', required: true },
+    { name: 'Ideology and Constitution of Pakistan', code: '', creditHours: '2', grade: '', required: true },
+    { name: 'Understanding Quran-IV', code: '', creditHours: '0', grade: '', required: false }
   ];
 
   const [selectedSemester, setSelectedSemester] = useState('');
@@ -87,6 +101,9 @@ const GPACalculator = () => {
         break;
       case '4':
         setCourses(semester4Courses);
+        break;
+      case '5':
+        setCourses(semester5Courses);
         break;
       default:
         setCourses([]);
@@ -185,6 +202,7 @@ const GPACalculator = () => {
                     <SelectItem value="2">Semester 2</SelectItem>
                     <SelectItem value="3">Semester 3</SelectItem>
                     <SelectItem value="4">Semester 4</SelectItem>
+                    <SelectItem value="5">Semester 5</SelectItem>
                   </SelectContent>
                 </Select>
               </div>
