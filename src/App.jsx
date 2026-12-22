@@ -69,6 +69,16 @@ const GPACalculator = () => {
     { name: 'Understanding Quran-IV', code: '', creditHours: '0', grade: '', required: false }
   ];
 
+  const semester6Courses = [
+    { name: 'Data Structures & Algorithm', code: 'CSC 221', creditHours: '3', grade: '', required: true },
+    { name: 'Data Structures & Algorithm Lab', code: 'CSL 221', creditHours: '1', grade: '', required: true },
+    { name: 'Embedded Systems Design', code: 'CEN 440', creditHours: '3', grade: '', required: true },
+    { name: 'Embedded Systems Design Lab', code: 'CEL 440', creditHours: '1', grade: '', required: true },
+    { name: 'Artificial Intelligence & Machine Learning', code: 'CEN 409', creditHours: '3', grade: '', required: true },
+    { name: 'Artificial Intelligence & Machine Learning Lab', code: 'CEL 409', creditHours: '1', grade: '', required: true },
+    { name: 'Distributive Robotics/Swarm Robotics', code: 'RIS 486', creditHours: '3', grade: '', required: true },
+  ];
+
   const [selectedSemester, setSelectedSemester] = useState('');
   const [courses, setCourses] = useState([]);
   const [showResults, setShowResults] = useState(false);
@@ -104,6 +114,9 @@ const GPACalculator = () => {
         break;
       case '5':
         setCourses(semester5Courses);
+        break;
+      case '6':
+        setCourses(semester6Courses);
         break;
       default:
         setCourses([]);
@@ -203,6 +216,7 @@ const GPACalculator = () => {
                     <SelectItem value="3">Semester 3</SelectItem>
                     <SelectItem value="4">Semester 4</SelectItem>
                     <SelectItem value="5">Semester 5</SelectItem>
+                    <SelectItem value="6">Semester 6</SelectItem>
                   </SelectContent>
                 </Select>
               </div>
