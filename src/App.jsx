@@ -142,7 +142,8 @@ const GPACalculator = () => {
       }
     });
 
-    return totalCredits === 0 ? 0 : (totalPoints / totalCredits).toFixed(2);
+    // The tiny offset makes exact halves (x.xx5) round up despite floating-point error
+    return totalCredits === 0 ? 0 : (totalPoints / totalCredits + 1e-9).toFixed(2);
   };
 
   const handleCalculate = () => {
